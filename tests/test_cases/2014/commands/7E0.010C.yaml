@@ -7,8 +7,8 @@ test_cases:
     RPM: 2240
   response: 7E804410C2300
 - expected_values:
-    RPM: 2623.5
-  response: 7E804410C28FE
+    RPM: 3711.75
+  response: 7E804410C39FF
 - expected_values:
-    RPM: 3984.25
-  response: 7E804410C3E41
+    RPM: 4616
+  response: 7E804410C4820
