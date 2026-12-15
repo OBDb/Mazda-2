@@ -4,8 +4,14 @@ test_cases:
     MAZDA2_VSS: 0
   response: 7E80462F40D00
 - expected_values:
+    MAZDA2_VSS: 3
+  response: 7E80462F40D03
+- expected_values:
     MAZDA2_VSS: 5
   response: 7E80462F40D05
 - expected_values:
     MAZDA2_VSS: 14
   response: 7E80462F40D0E
+- expected_values:
+    MAZDA2_VSS: 18
+  response: 7E80462F40D12
