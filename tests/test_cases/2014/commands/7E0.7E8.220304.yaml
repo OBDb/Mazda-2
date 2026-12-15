@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.220304
+test_cases:
+- expected_values:
+    MAZDA2_CMD_GEN_V: 14.04074
+  response: '7E8056203047064'
+- expected_values:
+    MAZDA2_CMD_GEN_V: 14.04952
+  response: '7E8056203047076'
+- expected_values:
+    MAZDA2_CMD_GEN_V: 14.06611
+  response: '7E8056203047098'
+- expected_values:
+    MAZDA2_CMD_GEN_V: 14.07343
+  response: 7E80562030470A7
+- expected_values:
+    MAZDA2_CMD_GEN_V: 14.08026
+  response: 7E80562030470B5
+- expected_values:
+    MAZDA2_CMD_GEN_V: 14.08661
+  response: 7E80562030470C2

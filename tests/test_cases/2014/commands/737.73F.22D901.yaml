@@ -1,0 +1,5 @@
+command_id: 737.73F.22D901
+test_cases:
+- expected_values:
+    MAZDA2_SRS_V_SUP: 19.28
+  response: 73F0562D901F100

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220918
+test_cases:
+- expected_values:
+    MAZDA2_TP2_V: 4.315
+  response: 7E80562091810DB
+- expected_values:
+    MAZDA2_TP2_V: 4.32
+  response: 7E80562091810E0
+- expected_values:
+    MAZDA2_TP2_V: 4.325
+  response: 7E80562091810E5

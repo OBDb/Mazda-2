@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2203BD
+test_cases:
+- expected_values:
+    MAZDA2_CL_LC: -0.00806
+  response: 7E8056203BDFFBE
+- expected_values:
+    MAZDA2_CL_LC: -0.00208
+  response: 7E8056203BDFFEF
+- expected_values:
+    MAZDA2_CL_LC: -0.00134
+  response: 7E8056203BDFFF5

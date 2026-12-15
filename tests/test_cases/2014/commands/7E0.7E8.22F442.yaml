@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    MAZDA2_BAT_V_7E0: 13.894
+  response: 7E80562F4423646
+- expected_values:
+    MAZDA2_BAT_V_7E0: 13.905
+  response: 7E80562F4423651
+- expected_values:
+    MAZDA2_BAT_V_7E0: 13.922
+  response: 7E80562F4423662
+- expected_values:
+    MAZDA2_BAT_V_7E0: 13.93
+  response: 7E80562F442366A
+- expected_values:
+    MAZDA2_BAT_V_7E0: 13.935
+  response: 7E80562F442366F
+- expected_values:
+    MAZDA2_BAT_V_7E0: 13.974
+  response: 7E80562F4423696

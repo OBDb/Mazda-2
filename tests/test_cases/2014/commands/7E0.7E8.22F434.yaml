@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22F434
+test_cases:
+- expected_values:
+    MAZDA2_AIR_FUEL_RAT: 14.22168
+  response: 7E80762F4347C577FE3
+- expected_values:
+    MAZDA2_AIR_FUEL_RAT: 14.64032
+  response: 7E80762F43480008000
+- expected_values:
+    MAZDA2_AIR_FUEL_RAT: 14.69527
+  response: 7E80762F434807B8003
+- expected_values:
+    MAZDA2_AIR_FUEL_RAT: 14.69572
+  response: 7E80762F434807C8003
+- expected_values:
+    MAZDA2_AIR_FUEL_RAT: 14.75023
+  response: 7E80762F43480F68005
+- expected_values:
+    MAZDA2_AIR_FUEL_RAT: 14.7681
+  response: 7E80762F434811E8006
+- expected_values:
+    MAZDA2_AIR_FUEL_RAT: 14.78686
+  response: 7E80762F43481488007

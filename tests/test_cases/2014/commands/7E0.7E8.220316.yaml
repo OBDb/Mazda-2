@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.220316
+test_cases:
+- expected_values:
+    MAZDA2_VCT_INT_DUTY: 17.37366
+  response: 7E805620316163D
+- expected_values:
+    MAZDA2_VCT_INT_DUTY: 17.39807
+  response: '7E8056203161645'
+- expected_values:
+    MAZDA2_VCT_INT_DUTY: 17.42554
+  response: 7E805620316164E
+- expected_values:
+    MAZDA2_VCT_INT_DUTY: 17.51709
+  response: 7E805620316166C
+- expected_values:
+    MAZDA2_VCT_INT_DUTY: 17.65137
+  response: '7E8056203161698'
+- expected_values:
+    MAZDA2_VCT_INT_DUTY: 17.70325
+  response: 7E80562031616A9
+- expected_values:
+    MAZDA2_VCT_INT_DUTY: 17.77649
+  response: 7E80562031616C1
+- expected_values:
+    MAZDA2_VCT_INT_DUTY: 17.81616
+  response: 7E80562031616CE
+- expected_values:
+    MAZDA2_VCT_INT_DUTY: 18.25867
+  response: 7E805620316175F

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22031A
+test_cases:
+- expected_values:
+    MAZDA2_VCT_INT_ERR: -0.75
+  response: 7E80562031AFFF4
+- expected_values:
+    MAZDA2_VCT_INT_ERR: -0.6875
+  response: 7E80562031AFFF5
+- expected_values:
+    MAZDA2_VCT_INT_ERR: -0.625
+  response: 7E80562031AFFF6
+- expected_values:
+    MAZDA2_VCT_INT_ERR: -0.1875
+  response: 7E80562031AFFFD
