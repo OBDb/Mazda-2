@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22F41F
+test_cases:
+- expected_values:
+    MAZDA2_RUN_TIME: 811
+  response: 7E80562F41F032B
+- expected_values:
+    MAZDA2_RUN_TIME: 841
+  response: 7E80562F41F0349
+- expected_values:
+    MAZDA2_RUN_TIME: 872
+  response: 7E80562F41F0368
+- expected_values:
+    MAZDA2_RUN_TIME: 953
+  response: 7E80562F41F03B9
+- expected_values:
+    MAZDA2_RUN_TIME: 1011
+  response: 7E80562F41F03F3
+- expected_values:
+    MAZDA2_RUN_TIME: 1033
+  response: 7E80562F41F0409
+- expected_values:
+    MAZDA2_RUN_TIME: 1086
+  response: 7E80562F41F043E

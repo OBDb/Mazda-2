@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2216E8
+test_cases:
+- expected_values:
+    MAZDA2_GEN_FC: 53.32723
+  response: 7E8056216E84442
+- expected_values:
+    MAZDA2_GEN_FC: 54.58152
+  response: 7E8056216E845DD
+- expected_values:
+    MAZDA2_GEN_FC: 57.02296
+  response: 7E8056216E848FD
+- expected_values:
+    MAZDA2_GEN_FC: 59.5285
+  response: 7E8056216E84C32
+- expected_values:
+    MAZDA2_GEN_FC: 59.70855
+  response: 7E8056216E84C6D

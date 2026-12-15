@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221279
+test_cases:
+- expected_values:
+    MAZDA2_IAT_SENS_V: 1.66178
+  response: '7E8056212790154'
+- expected_values:
+    MAZDA2_IAT_SENS_V: 1.68133
+  response: '7E8056212790158'
+- expected_values:
+    MAZDA2_IAT_SENS_V: 1.70088
+  response: 7E805621279015C
+- expected_values:
+    MAZDA2_IAT_SENS_V: 1.75953
+  response: '7E8056212790168'
+- expected_values:
+    MAZDA2_IAT_SENS_V: 1.83773
+  response: '7E8056212790178'
+- expected_values:
+    MAZDA2_IAT_SENS_V: 1.87683
+  response: '7E8056212790180'
+- expected_values:
+    MAZDA2_IAT_SENS_V: 1.89638
+  response: '7E8056212790184'

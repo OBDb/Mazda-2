@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22093C
+test_cases:
+- expected_values:
+    MAZDA2_ETC_ACT_DEG: 0.04492
+  response: 7E80562093C0017
+- expected_values:
+    MAZDA2_ETC_ACT_DEG: 0.07617
+  response: 7E80562093C0027
+- expected_values:
+    MAZDA2_ETC_ACT_DEG: 0.09961
+  response: 7E80562093C0033
+- expected_values:
+    MAZDA2_ETC_ACT_DEG: 0.11719
+  response: 7E80562093C003C
+- expected_values:
+    MAZDA2_ETC_ACT_DEG: 0.11914
+  response: 7E80562093C003D
+- expected_values:
+    MAZDA2_ETC_ACT_DEG: 0.12305
+  response: 7E80562093C003F
+- expected_values:
+    MAZDA2_ETC_ACT_DEG: 0.13672
+  response: 7E80562093C0046

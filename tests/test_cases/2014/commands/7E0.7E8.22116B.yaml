@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22116B
+test_cases:
+- expected_values:
+    MAZDA2_IGN_TIM_CYL1: 0.5
+  response: 7E80562116B0002
+- expected_values:
+    MAZDA2_IGN_TIM_CYL1: 0.75
+  response: 7E80562116B0003
+- expected_values:
+    MAZDA2_IGN_TIM_CYL1: 1
+  response: 7E80562116B0004
+- expected_values:
+    MAZDA2_IGN_TIM_CYL1: 1.25
+  response: 7E80562116B0005
+- expected_values:
+    MAZDA2_IGN_TIM_CYL1: 1.5
+  response: 7E80562116B0006
+- expected_values:
+    MAZDA2_IGN_TIM_CYL1: 1.75
+  response: 7E80562116B0007
+- expected_values:
+    MAZDA2_IGN_TIM_CYL1: 3.75
+  response: 7E80562116B000F
+- expected_values:
+    MAZDA2_IGN_TIM_CYL1: 14.25
+  response: 7E80562116B0039

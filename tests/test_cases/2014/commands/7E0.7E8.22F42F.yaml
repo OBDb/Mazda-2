@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F42F
+test_cases:
+- expected_values:
+    MAZDA2_FLI: 12.15686
+  response: 7E80462F42F1F
+- expected_values:
+    MAZDA2_FLI: 38.43137
+  response: 7E80462F42F62
+- expected_values:
+    MAZDA2_FLI: 38.82353
+  response: 7E80462F42F63
