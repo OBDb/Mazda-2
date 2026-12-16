@@ -1,32 +1,8 @@
 command_id: 7E0.7E8.22F443
 test_cases:
 - expected_values:
-    MAZDA2_ENG_LOAD_ACT: 21.17647
-  response: 7E80562F4430036
+    MAZDA2_ENG_LOAD_ACT: 10.19608
+  response: 7E80562F443001A
 - expected_values:
-    MAZDA2_ENG_LOAD_ACT: 22.35294
-  response: 7E80562F4430039
-- expected_values:
-    MAZDA2_ENG_LOAD_ACT: 23.13725
-  response: 7E80562F443003B
-- expected_values:
-    MAZDA2_ENG_LOAD_ACT: 23.52941
-  response: 7E80562F443003C
-- expected_values:
-    MAZDA2_ENG_LOAD_ACT: 23.92157
-  response: 7E80562F443003D
-- expected_values:
-    MAZDA2_ENG_LOAD_ACT: 26.66667
-  response: 7E80562F4430044
-- expected_values:
-    MAZDA2_ENG_LOAD_ACT: 27.45098
-  response: 7E80562F4430046
-- expected_values:
-    MAZDA2_ENG_LOAD_ACT: 29.80392
-  response: 7E80562F443004C
-- expected_values:
-    MAZDA2_ENG_LOAD_ACT: 35.29412
-  response: 7E80562F443005A
-- expected_values:
-    MAZDA2_ENG_LOAD_ACT: 53.72549
-  response: 7E80562F4430089
+    MAZDA2_ENG_LOAD_ACT: 83.52941
+  response: 7E80562F44300D5

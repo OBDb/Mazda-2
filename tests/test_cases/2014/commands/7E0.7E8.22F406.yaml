@@ -1,6 +1,15 @@
 command_id: 7E0.7E8.22F406
 test_cases:
 - expected_values:
+    MAZDA2_STFT: -11.71875
+  response: 7E80462F40671
+- expected_values:
+    MAZDA2_STFT: -7.03125
+  response: 7E80462F40677
+- expected_values:
+    MAZDA2_STFT: -3.90625
+  response: 7E80462F4067B
+- expected_values:
     MAZDA2_STFT: -2.34375
   response: 7E80462F4067D
 - expected_values:
@@ -9,6 +18,12 @@ test_cases:
 - expected_values:
     MAZDA2_STFT: -0.78125
   response: 7E80462F4067F
+- expected_values:
+    MAZDA2_STFT: 0
+  response: 7E80462F40680
+- expected_values:
+    MAZDA2_STFT: 0.78125
+  response: 7E80462F40681
 - expected_values:
     MAZDA2_STFT: 1.5625
   response: 7E80462F40682
