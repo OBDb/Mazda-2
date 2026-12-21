@@ -1,6 +1,15 @@
 command_id: 7E0.7E8.22F40B
 test_cases:
 - expected_values:
+    MAZDA2_MAP_7E0: 2.6107
+  response: '7E8 04 62 F4 0B 12 '
+- expected_values:
+    MAZDA2_MAP_7E0: 4.78629
+  response: '7E8 04 62 F4 0B 21 '
+- expected_values:
+    MAZDA2_MAP_7E0: 6.81683
+  response: '7E8 04 62 F4 0B 2F '
+- expected_values:
     MAZDA2_MAP_7E0: 2.90078
   response: 7E80462F40B14
 - expected_values:
