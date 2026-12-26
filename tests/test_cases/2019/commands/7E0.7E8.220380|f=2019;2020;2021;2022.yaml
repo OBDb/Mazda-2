@@ -1,0 +1,18 @@
+# Synthetic decoder checks for DJ5FS 1.5 SKYACTIV-D.
+command_id: 7E0.7E8.220380|f=2019;2020;2021;2022
+test_cases:
+- expected_values:
+    MAZDA2_XD_ACT: 0
+  response: '7E80462038000'
+- expected_values:
+    MAZDA2_XD_ACT: 0
+  response: '7E80462038001'
+- expected_values:
+    MAZDA2_XD_ACT: 1
+  response: '7E80462038002'
+- expected_values:
+    MAZDA2_XD_ACT: 0
+  response: '7E80462038080'
+- expected_values:
+    MAZDA2_XD_ACT: 1
+  response: '7E80462038082'

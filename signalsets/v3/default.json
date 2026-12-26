@@ -273,6 +273,10 @@
   "signals": [
     {"id": "MAZDA2_GEN_CTRL", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 0.003052, "unit": "percent" }, "name": "Generator control"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0380"}, "freq": 5, "filter": { "years": [2019, 2020, 2021, 2022] },
+  "signals": [
+    {"id": "MAZDA2_XD_ACT", "path": "Engine.DPF", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "scalar" }, "name": "DPF regeneration activity bit", "description": "Experimental for DJ5FS 1.5 SKYACTIV-D."}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0393"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2016, 2018, 2019, 2021, 2022, 2023, 2024], "from": 2026 },
   "signals": [
     {"id": "MAZDA2_AC_P", "path": "Climate", "fmt": { "len": 16, "max": 1000, "mul": 245251, "div": 845473, "unit": "psi" }, "name": "A/C compressor pressure"}
@@ -309,6 +313,26 @@
   "signals": [
     {"id": "MAZDA2_GLOW_PLUG_CMD_STAT", "path": "Engine", "fmt": {           "len": 8, "max": 251, "min": -4, "add": -4, "unit": "scalar" }, "name": "Glow plug, commanded status"},
     {"id": "MAZDA2_LOW_OIL_P_SWITCH",   "path": "Engine", "fmt": {"bix": 22, "len": 1, "max": 1,                         "unit": "offon"  }, "name": "Low oil pressure switch"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "042B"}, "freq": 60, "filter": { "years": [2019, 2020, 2021, 2022] },
+  "signals": [
+    {"id": "MAZDA2_XD_ACC_ALT", "path": "Engine.DPF", "fmt": { "len": 16, "max": 99.9984741211, "mul": 25, "div": 16384, "unit": "gramsPerLiter" }, "name": "DPF particulate accumulation channel B", "description": "Experimental for DJ5FS 1.5 SKYACTIV-D."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "042C"}, "freq": 60, "filter": { "years": [2019, 2020, 2021, 2022] },
+  "signals": [
+    {"id": "MAZDA2_XD_ACC", "path": "Engine.DPF", "fmt": { "len": 16, "max": 99.9984741211, "mul": 25, "div": 16384, "unit": "gramsPerLiter" }, "name": "DPF particulate accumulation", "description": "Experimental for DJ5FS 1.5 SKYACTIV-D."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "042D"}, "freq": 60, "filter": { "years": [2019, 2020, 2021, 2022] },
+  "signals": [
+    {"id": "MAZDA2_XD_GEN", "path": "Engine.DPF", "fmt": { "len": 16, "max": 99.9984741211, "mul": 25, "div": 16384, "unit": "gramsPerLiter" }, "name": "DPF particulate generation estimate", "description": "Experimental for DJ5FS 1.5 SKYACTIV-D."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0432"}, "freq": 60, "filter": { "years": [2019, 2020, 2021, 2022] },
+  "signals": [
+    {"id": "MAZDA2_XD_COUNT", "path": "Engine.DPF", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "DPF regeneration counter", "description": "Experimental for DJ5FS 1.5 SKYACTIV-D."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0434"}, "freq": 60, "filter": { "years": [2019, 2020, 2021, 2022] },
+  "signals": [
+    {"id": "MAZDA2_XD_DIST", "path": "Engine.DPF", "fmt": {"bix": 8, "len": 24, "max": 25599.9984741211, "mul": 25, "div": 16384, "unit": "kilometers" }, "name": "Distance since DPF regeneration ended", "description": "Experimental for DJ5FS 1.5 SKYACTIV-D."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "053B"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], "from": 2026 },
   "signals": [
@@ -557,6 +581,10 @@
     {"id": "MAZDA2_SLOPE_SENS",       "path": "Engine",       "fmt": {"bix": 104, "len": 16, "max": 327,   "min": -327,            "div": 100,  "add": -327.68, "unit": "percent"           }, "name": "Slope sensor"},
     {"id": "MAZDA2_RPM_7E1",          "path": "Movement",     "fmt": {"bix": 448, "len": 8,  "max": 16320,              "mul": 64,                              "unit": "rpm"               }, "name": "Engine RPM",                     "suggestedMetric": "engineSpeed"},
     {"id": "MAZDA2_GEAR_RAT_7E1",     "path": "Transmission", "fmt": {"bix": 576, "len": 16, "max": 65.53,                         "div": 1000,                 "unit": "scalar"            }, "name": "Gear ratio"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1A12"}, "freq": 5, "filter": { "years": [2019, 2020, 2021, 2022] },
+  "signals": [
+    {"id": "MAZDA2_XD_SELECTOR", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Automatic selector and gear code", "description": "Experimental for DJ5FS 1.5 SKYACTIV-D. Decimal 50, 60 and 70 indicate neutral, reverse and park."}
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1E12"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2022, 2023, 2024], "from": 2026 },
   "signals": [
