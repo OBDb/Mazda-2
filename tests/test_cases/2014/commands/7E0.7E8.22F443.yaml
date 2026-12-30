@@ -10,5 +10,5 @@ test_cases:
     MAZDA2_ENG_LOAD_ACT: 7.05882
   response: 7E80562F4430012
 - expected_values:
-    MAZDA2_ENG_LOAD_ACT: 83.52941
-  response: 7E80562F44300D5
+    MAZDA2_ENG_LOAD_ACT: 85.09804
+  response: 7E80562F44300D9
